@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1028,
+  "structure": "umbrella",
+  "slug": "conveyanceraustralia-109",
+  "project": "conveyancing-services-australia-suburb-guide-31c69b979fb9b4fd04",
+  "parent_t1_ref": "conveyanceraustralia-154",
+  "node_role": "feeder",
+  "money_target": "conveyanceraustralia.com.au",
+  "primary_kw": "conveyancing services australia suburb guide",
+  "intended_url": "http://conveyancing-services-australia-suburb-guide-31c69b979fb9b4fd04.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "9dc2dd280825fd99",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/conveyanceraustralia-154/",
+      "anchor": "Conveyancing Services Australia Timeline: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
